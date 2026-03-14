@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sadik 👋
 
-<!--
-**sadik-kuraner/sadik-kuraner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Below you can find an overview of my Python projects.
 
-Here are some ideas to get you started:
+## Portfolio Projects (Public)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Password Generator](https://github.com/sadik-kuraner/password_generator)
+  A Python project to generate secure passwords.
+- [Monthly Expenses Overview](https://github.com/sadik-kuraner/maandelijkse_uitgaven)
+  A project to track, add and remove monthly expenses.
+
+## Beginner Projects (Private)
+
+- Calculator
+- Dice Rolling Game
+- Hangman
+- LLM Starter
+- Number Guessing Game
+- QR Code Generator
+- Quiz Game
+- Rock, Paper, Scissors
+- To-Do List
+- Weather Checker
+
+## Technologies
+
+## Currently Learning
