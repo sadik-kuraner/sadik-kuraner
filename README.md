@@ -1,6 +1,6 @@
 # Hi, I'm Sadik 👋
 
-Below you can find an overview of my Python projects.
+I have a few months of experience with Python and enjoy building projects to improve my skills. Below you can find an overview of my Python projects.
 
 ## Portfolio Projects (Public)
 
