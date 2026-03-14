@@ -23,5 +23,13 @@ Below you can find an overview of my Python projects.
 - Weather Checker
 
 ## Technologies
+- Python 🐍
+- Python Standard Library (`random`, `string`, `json`, `os`)
+- File I/O (reading and writing data)
+- Functions / Modular Scripting
+- Command-Line Interface (CLI)
 
 ## Currently Learning
+- LLM integration (Large Language Models, like ChatGPT API)
+- Basics of Flask for Python web apps
+- Python automation (scripts to automate daily tasks)
