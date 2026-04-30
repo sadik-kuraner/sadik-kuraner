@@ -1,13 +1,13 @@
 # Hi, I'm Sadik 👋
 
-I have a few months of experience with Python and enjoy building projects to improve my skills. Below you can find an overview of my Python projects.
+I have a few months of experience with Python and enjoy building practical projects to improve my skills. I am currently learning Python with the goal of building automation tools, data workflows, and AI-powered solutions.
 
 ## Portfolio Projects (Public)
 
 - [Password Generator](https://github.com/sadik-kuraner/password_generator)
-  A Python project to generate secure passwords.
+  A CLI app to generate customizable secure passwords, check password strength, and store encrypted results.
 - [Monthly Expenses Overview](https://github.com/sadik-kuraner/maandelijkse_uitgaven)
-  A project to track, add and remove monthly expenses.
+  A CLI app to track, add, and remove monthly expenses by category, with payment status updates and automatic JSON saving.
 
 ## Beginner Projects (Private)
 
@@ -23,13 +23,18 @@ I have a few months of experience with Python and enjoy building projects to imp
 - Weather Checker
 
 ## Technologies
-- Python 🐍
-- Python Standard Library (`random`, `string`, `json`, `os`)
-- File I/O (reading and writing data)
-- Functions / Modular Scripting
+
+- Python
+- Python Standard Library (`secrets`, `json`, `os`)
 - Command-Line Interface (CLI)
+- File I/O and JSON data storage
+- Environment variables
+- Fernet encryption
+- Functions and modular scripting
 
 ## Currently Learning
-- LLM integration (Large Language Models, like ChatGPT API)
-- Basics of Flask for Python web apps
+
 - Python automation (scripts to automate daily tasks)
+- Data processing with Python
+- LLM integration with APIs
+- Building practical AI-powered tools
