@@ -1,6 +1,6 @@
 # Hi, I'm Sadik 👋
 
-I have a few months of experience with Python and enjoy building practical projects to improve my skills. I am currently learning Python with the goal of building automation tools, data workflows, and AI-powered solutions.
+I have been learning Python for several months and enjoy building practical projects. My focus is on automation tools, data workflows, and AI-powered solutions.
 
 ## Portfolio Projects (Public)
 
@@ -8,6 +8,8 @@ I have a few months of experience with Python and enjoy building practical proje
   A CLI app to generate customizable secure passwords, check password strength, and store encrypted results.
 - [Monthly Expenses Overview](https://github.com/sadik-kuraner/maandelijkse_uitgaven)
   A CLI app to track, add, and remove monthly expenses by category, with payment status updates and automatic JSON saving.
+- [Portfolio Tracker](https://github.com/sadik-kuraner/portfolio_tracker)
+  An automated stock portfolio tracker that calculates total returns, generates weekly AI summaries via Claude, and emails Excel reports automatically using GitHub Actions.
 
 ## Beginner Projects (Private)
 
@@ -31,10 +33,14 @@ I have a few months of experience with Python and enjoy building practical proje
 - Environment variables
 - Fernet encryption
 - Functions and modular scripting
+- pandas and yfinance for data processing
+- Claude API (Anthropic) for AI integration
+- GitHub Actions for scheduled automation
+- SMTP email automation
+- Excel file handling (openpyxl)
 
 ## Currently Learning
 
-- Python automation (scripts to automate daily tasks)
-- Data processing with Python
-- LLM integration with APIs
-- Building practical AI-powered tools
+- Advanced Python patterns (classes, OOP)
+- Building more complex AI-powered workflows
+- Data analysis and visualization
