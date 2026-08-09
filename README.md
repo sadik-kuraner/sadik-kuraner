@@ -2,7 +2,7 @@
 
 I have been learning Python for several months and enjoy building practical projects. My focus is on automation tools, data workflows, and AI-powered solutions.
 
-## Portfolio Projects (Public)
+## Portfolio Projects
 
 - [Password Generator](https://github.com/sadik-kuraner/password_generator)
   A CLI app to generate customizable secure passwords, check password strength, and store encrypted results.
