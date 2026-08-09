@@ -8,8 +8,8 @@ I have been learning Python for several months and enjoy building practical proj
   A CLI app to generate customizable secure passwords, check password strength, and store encrypted results.
 - [Monthly Expenses Overview](https://github.com/sadik-kuraner/maandelijkse_uitgaven)
   A CLI app to track, add, and remove monthly expenses by category, with payment status updates and automatic JSON saving.
-- [Portfolio Tracker](https://github.com/sadik-kuraner/portfolio_tracker)
-  An automated stock portfolio tracker that calculates total returns, generates weekly AI summaries via Claude, and emails Excel reports automatically using GitHub Actions.
+- **Portfolio Tracker** *(private: contains personal financial data)*
+  An automated stock and Bitcoin portfolio tracker that calculates total returns, generates weekly AI summaries via Claude, and emails Excel reports automatically using GitHub Actions.
 
 ## Beginner Projects (Private)
 
